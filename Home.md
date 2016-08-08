@@ -14,7 +14,8 @@ The Arcadia Project
 Forwards, and Backwards. Needs to be reworked to make it where it dosent auto stop.
 
 * Add Hyperdrive //Finished but Particle Effects
-* //Subsytems
+* 
+* **Subsystems that need to be added**
 * Add Power Systems
 * Add Health
 * Add Shields
