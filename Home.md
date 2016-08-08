@@ -20,6 +20,6 @@ Forwards, and Backwards. Needs to be reworked to make it where it dosent auto st
 * Add Health
 * Add Shields
 * Add Weapons
-* Add the Ability to Exit and Enter the Shi
+* Add the Ability to Exit and Enter the Ship
 * Fix the Models where i dont have to recode each time because the Axis are wrong
 
